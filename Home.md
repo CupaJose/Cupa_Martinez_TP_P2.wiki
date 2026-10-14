@@ -6,5 +6,5 @@ Esta desarrollado en C# usando principios SOLID
 **Contenido de esta documentación:**
 1. [Análisis del problema](https://github.com/CupaJose/Cupa_Martinez_TP_P2/wiki/1_An%C3%A1lisis-del-problema)
 2. [Requerimientos](https://github.com/CupaJose/Cupa_Martinez_TP_P2/wiki/2_Requerimientos)
-4. [Modelado UML]()
+4. [Modelado UML](https://github.com/CupaJose/Cupa_Martinez_TP_P2.wiki.git)
 4. [Diseño de subsistemas]()
